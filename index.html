@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QR Code Generator — AXON</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="axon-canvas" aria-hidden="true"></canvas>
+
+  <main class="stage">
+    <section id="qr-panel" class="glass-panel" aria-label="QR Code Generator">
+      <header class="panel-header">
+        <span class="eyebrow">AXON // QR MATRIX ENCODER</span>
+        <h1>QR Code Generator</h1>
+      </header>
+
+      <div class="form-group">
+        <label for="qr-input" class="field-label">TEXT OR URL TO ENCODE</label>
+        <input
+          type="text"
+          id="qr-input"
+          class="text-input"
+          placeholder="https://github.com/prasadkumar13"
+          value="https://github.com/prasadkumar13"
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="form-row">
+        <div class="form-group flex-1">
+          <label for="filename-input" class="field-label">PNG FILE NAME</label>
+          <input
+            type="text"
+            id="filename-input"
+            class="text-input"
+            placeholder="myqr"
+            value="myqr"
+            autocomplete="off"
+          />
+        </div>
+        <button type="button" id="generate-btn" class="primary-btn">GENERATE QR</button>
+      </div>
+
+      <p id="error-msg" class="error-msg hidden" role="alert"></p>
+
+      <div id="qr-preview-wrap" class="qr-preview-wrap">
+        <div class="qr-frame">
+          <canvas id="qr-canvas" aria-label="Generated QR Code"></canvas>
+        </div>
+        <div class="preview-meta">
+          <span id="qr-status" class="qr-status">READY // 300×300 PNG</span>
+          <button type="button" id="download-btn" class="secondary-btn">DOWNLOAD PNG</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
