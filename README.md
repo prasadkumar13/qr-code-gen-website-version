@@ -6,8 +6,6 @@
 
 The **website version** of my [QR code generator](https://github.com/prasadkumar13/qr-code-generator) — a glassmorphic web app layered over an AXON-style three.js GPU particle cloud and fluid simulation. Type anything, get a QR code, download the PNG — entirely in the browser, no server, no uploads.
 
-Built on the **1000 Projects** ladder as the designer companion to the Day 6 Python CLI version.
-
 ## ✨ Features
 
 - **Instant in-browser generation** — enter any text, URL, or Wi-Fi string and the QR renders immediately
@@ -45,7 +43,7 @@ git clone https://github.com/prasadkumar13/qr-code-gen-website-version.git
 
 ## 🔗 Related
 
-- [qr-code-generator](https://github.com/prasadkumar13/qr-code-generator) — the original Python CLI version (Day 6)
+- [qr-code-generator](https://github.com/prasadkumar13/qr-code-generator) — the original Python CLI version
 - [typing-speed-test](https://github.com/prasadkumar13/typing-speed-test) — the same AXON background treatment on a typing test
 
 ## 👨‍💻 Author
